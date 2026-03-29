@@ -1,0 +1,9 @@
+Create a minimalist product card for this product.
+
+Criteria:
+1. Studio photo
+2. Good advertising angles
+3. Show the product from different angles
+4. Do not change the product's text, color, shape, or design
+5. Add one shot of the product
+6. Create a neat, visually appealing card in the style of a marketplace
